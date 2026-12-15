@@ -1,0 +1,101 @@
+/* Tema FENIX - LOGISTIC */
+body {
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --fenix-red: #990000;
+  --fenix-red-dark: #6b0000;
+  --fenix-red-light: #c00000;
+}
+
+.theme-red { background-color: var(--fenix-red) !important; color: white !important; }
+.theme-red-btn { background-color: var(--fenix-red) !important; color: white !important; border: none; }
+.theme-red-btn:hover { background-color: var(--fenix-red-light) !important; color: white !important; }
+
+.navbar-logistic { background-color: var(--fenix-red) !important; }
+.navbar-logistic .nav-link,
+.navbar-logistic .navbar-brand { color: white !important; }
+.navbar-logistic .nav-link:hover { color: #ffd !important; }
+.navbar-logistic .nav-link.active { font-weight: bold; text-decoration: underline; }
+
+/* Login */
+.login-bg {
+  background: linear-gradient(135deg, #990000 0%, #3a0000 100%);
+  min-height: 100vh;
+}
+.tarjeta-login {
+  transition: all 0.3s ease;
+  max-width: 460px;
+  width: 100%;
+}
+.tarjeta-login:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Dashboard */
+.tarjeta-modulo {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s, color 0.2s;
+  text-decoration: none;
+  color: #333;
+  display: block;
+  height: 100%;
+  border: none;
+}
+.tarjeta-modulo:hover {
+  transform: translateY(-5px);
+  color: var(--fenix-red);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+.tarjeta-modulo i { font-size: 2.2rem; margin-bottom: 10px; display: block; color: #333; }
+.tarjeta-modulo:hover i { color: var(--fenix-red); }
+
+.hero-dashboard {
+  background: linear-gradient(135deg, var(--fenix-red) 0%, var(--fenix-red-dark) 100%);
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* Filas especiales */
+.fila-vencida { background-color: #f8d7da !important; }
+.fila-stock-bajo { background-color: #fff3cd !important; }
+.table-success { --bs-table-bg: #d1e7dd; }
+.table-warning { --bs-table-bg: #fff3cd; }
+.table-danger { --bs-table-bg: #f8d7da; }
+
+/* Modales */
+.modal { z-index: 1050; }
+
+/* Toast */
+#toast-root .toast { min-width: 280px; }
+
+/* Card headers */
+.card-header.bg-success { background-color: var(--fenix-red) !important; }
+.card-header.btn-success { background-color: var(--fenix-red) !important; }
+
+/* Botones */
+.btn-success { background-color: var(--fenix-red) !important; border-color: var(--fenix-red) !important; }
+.btn-success:hover { background-color: var(--fenix-red-light) !important; border-color: var(--fenix-red-light) !important; }
+
+/* Badges */
+.badge-estado-PENDIENTE { background: #ffc107; color: #000; }
+.badge-estado-RECIBIDO { background: #198754; color: #fff; }
+.badge-estado-CANCELADO { background: #dc3545; color: #fff; }
+
+/* Kardex */
+.kardex-entrada { color: #198754; font-weight: bold; }
+.kardex-salida { color: #dc3545; font-weight: bold; }
+
+/* SPA content */
+#app > .container-fluid { padding-top: 1rem; }
+
+/* Un helper visual */
+.small-muted { font-size: 0.8rem; color: #6c757d; }
